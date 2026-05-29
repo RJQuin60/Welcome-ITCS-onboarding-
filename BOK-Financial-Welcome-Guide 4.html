@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to BOK Financial — New Hire Guide</title>
+<style>
+  :root{
+    --bok-red:#C8102E;
+    --bok-red-bright:#E31837;
+    --bok-red-dark:#9A0C23;
+    --bok-red-deep:#5C0816;
+    --bok-orange:#F26722;
+    --bok-orange-bright:#FF8C2A;
+    --bok-orange-light:#FBA94B;
+    --bok-gold:#FFB627;
+    --bok-pink:#FF4D6D;
+    --ink:#1A1A1A;
+    --ink-soft:#3D3D3D;
+    --ink-muted:#6B6B6B;
+    --line:#EDEDED;
+    --line-soft:#F5F5F5;
+    --bg:#FFF8F4;
+    --card:#FFFFFF;
+    --tint:#FFEEF0;
+    --tint-orange:#FFF1E4;
+    --grad-hero:linear-gradient(135deg,#3B0510 0%,#5C0816 30%,#8A0A1F 65%,#C8102E 100%);
+    --grad-red:linear-gradient(135deg,#C8102E 0%,#E31837 100%);
+    --grad-red-orange:linear-gradient(135deg,#C8102E 0%,#F26722 100%);
+    --grad-orange:linear-gradient(135deg,#F26722 0%,#FFB627 100%);
+    --grad-warm:linear-gradient(135deg,#FFEEF0 0%,#FFF1E4 100%);
+    --shadow:0 2px 4px rgba(92,8,22,.06), 0 12px 32px rgba(200,16,46,.10);
+    --shadow-lg:0 8px 16px rgba(92,8,22,.10), 0 32px 64px rgba(200,16,46,.18);
+    --shadow-glow:0 0 0 1px rgba(200,16,46,.15), 0 8px 24px rgba(200,16,46,.25);
+    --radius:16px;
+    --radius-sm:10px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    background-image:
+      radial-gradient(circle at 0% 0%, rgba(242,103,34,.05) 0%, transparent 45%),
+      radial-gradient(circle at 100% 100%, rgba(200,16,46,.04) 0%, transparent 45%);
+    background-attachment:fixed;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    text-rendering:optimizeLegibility;
+    font-feature-settings:"kern" 1, "liga" 1, "calt" 1, "ss01" 1;
+  }
+  a{color:var(--bok-red);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s ease, color .2s ease}
+  a:hover{border-bottom-color:var(--bok-red);color:var(--bok-red-dark)}
+  h1,h2,h3,h4{font-weight:600;letter-spacing:-0.015em;color:var(--ink);margin:0}
+  h1{font-size:2.6rem;line-height:1.08;font-weight:300;letter-spacing:-0.025em}
+  h2{font-size:2.1rem;line-height:1.15;font-weight:500;margin-bottom:.65rem;letter-spacing:-0.025em}
+  h3{font-size:1.1rem;line-height:1.35;font-weight:700;margin-bottom:.4rem;letter-spacing:-0.01em}
+  h4{font-size:0.78rem;font-weight:700;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.12em}
+  p{margin:0 0 1rem 0;color:var(--ink-soft);font-size:.985rem}
+  ::selection{background:rgba(200,16,46,.18);color:var(--bok-red-deep)}
+
+  /* Layout */
+  .app{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 1.5rem 3rem;
+  }
+
+  /* Header */
+  header.hero{
+    background:var(--grad-hero);
+    color:#fff;
+    padding:3.5rem 0 4.5rem;
+    margin-bottom:0;
+    position:relative;
+    overflow:hidden;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  header.hero::before{
+    content:"";
+    position:absolute;
+    top:-160px;right:-160px;
+    width:560px;height:560px;
+    background:radial-gradient(circle at 50% 50%, rgba(242,103,34,.45) 0%, rgba(242,103,34,.15) 40%, transparent 70%);
+    border-radius:50%;
+    pointer-events:none;
+  }
+  header.hero::after{
+    content:"";
+    position:absolute;
+    bottom:-200px;left:-160px;
+    width:460px;height:460px;
+    background:radial-gradient(circle at 50% 50%, rgba(255,77,109,.22) 0%, rgba(200,16,46,.1) 40%, transparent 70%);
+    border-radius:50%;
+    pointer-events:none;
+  }
+  .hero-inner{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 1.5rem;
+    position:relative;
+    z-index:2;
+  }
+  .brand{
+    display:flex;align-items:center;gap:.85rem;
+    margin-bottom:2rem;
+  }
+  .brand-mark{
+    width:54px;height:54px;
+    display:inline-block;
+    object-fit:contain;
+    background:#fff;
+    padding:6px;
+    border-radius:12px;
+    box-shadow:0 6px 16px rgba(0,0,0,.2);
+  }
+  .brand-text{
+    font-size:1rem;font-weight:700;color:#fff;
+    letter-spacing:.04em;
+    text-shadow:0 2px 8px rgba(0,0,0,.15);
+  }
+  .brand-text small{display:block;font-size:.7rem;font-weight:500;color:rgba(255,255,255,.75);letter-spacing:.14em;text-transform:uppercase;margin-top:.15rem}
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:.6rem;
+    padding:.5rem 1.1rem .5rem .9rem;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(14px) saturate(140%);
+    -webkit-backdrop-filter:blur(14px) saturate(140%);
+    border:1px solid rgba(255,255,255,.22);
+    border-radius:100px;
+    font-size:.7rem;
+    font-weight:600;
+    color:#fff;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    margin-bottom:1.6rem;
+    box-shadow:0 4px 14px rgba(0,0,0,.12), inset 0 1px 0 rgba(255,255,255,.12);
+  }
+  .eyebrow::before{
+    content:"";
+    width:6px;height:6px;
+    border-radius:50%;
+    background:var(--bok-gold);
+    box-shadow:0 0 10px rgba(255,182,39,.7);
+  }
+  .hero-meta{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+    font-size:.72rem;
+    color:rgba(255,255,255,.6);
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:500;
+    margin-bottom:1.4rem;
+  }
+  .hero-meta .divider{
+    width:24px;height:1px;
+    background:rgba(255,255,255,.3);
+  }
+  .hero-title{
+    color:#fff;
+    font-weight:200;
+    font-size:3.6rem;
+    line-height:1.04;
+    margin-bottom:1.2rem;
+    text-shadow:0 4px 24px rgba(0,0,0,.22);
+    letter-spacing:-0.035em;
+  }
+  .hero-title strong{
+    font-weight:500;
+    background:linear-gradient(95deg,#FFB627 0%,#FFE7B8 60%,#FFFFFF 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    letter-spacing:-0.03em;
+  }
+  .hero-sub{
+    font-size:1.12rem;
+    color:rgba(255,255,255,.85);
+    max-width:640px;
+    margin-bottom:2rem;
+    text-shadow:0 1px 2px rgba(0,0,0,.1);
+    line-height:1.6;
+    font-weight:400;
+  }
+  .hero-rule{
+    width:56px;height:2px;
+    background:linear-gradient(90deg,var(--bok-gold) 0%, var(--bok-orange) 100%);
+    margin:0 0 1.4rem;
+    border-radius:2px;
+    box-shadow:0 0 12px rgba(255,182,39,.4);
+  }
+
+  .quick-row{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:1rem;
+    margin:1.6rem 0 0;
+  }
+  .quick{
+    background:#EDEFF2;
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:var(--radius);
+    padding:1.25rem 1.35rem;
+    color:#000;
+    transition:transform .3s cubic-bezier(.4,0,.2,1), box-shadow .3s ease, background .3s ease;
+    box-shadow:0 8px 24px rgba(0,0,0,.14);
+    position:relative;
+    overflow:hidden;
+  }
+  .quick::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;
+    width:3px;height:100%;
+    background:var(--grad-red-orange);
+    opacity:0;
+    transition:opacity .3s ease;
+  }
+  .quick:hover{
+    transform:translateY(-3px);
+    background:#F4F6F8;
+    box-shadow:0 16px 36px rgba(0,0,0,.2);
+  }
+  .quick:hover::before{opacity:1}
+  .quick .label{font-size:.66rem;font-weight:700;color:#5C0816;text-transform:uppercase;letter-spacing:.18em;margin-bottom:.55rem;opacity:.85}
+  .quick .val{font-size:1.05rem;font-weight:600;color:#1A1A1A;letter-spacing:-.015em;line-height:1.3;font-variant-numeric:tabular-nums}
+  .quick .val small{font-weight:500;color:#1A1A1A;opacity:.55;font-size:.78rem;display:block;margin-top:.25rem;letter-spacing:0}
+
+  /* Tab nav */
+  nav.tabs{
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(20px) saturate(180%);
+    -webkit-backdrop-filter:blur(20px) saturate(180%);
+    border-bottom:1px solid var(--line);
+    position:sticky;
+    top:0;
+    z-index:50;
+    margin:0;
+    box-shadow:0 2px 16px rgba(92,8,22,.06);
+  }
+  .tabs-inner{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 1.5rem;
+    display:flex;
+    gap:.25rem;
+    overflow-x:auto;
+    scrollbar-width:thin;
+  }
+  .tabs-inner::-webkit-scrollbar{height:4px}
+  .tabs-inner::-webkit-scrollbar-thumb{background:var(--bok-red);border-radius:2px}
+  .tab{
+    flex:0 0 auto;
+    padding:1.15rem 1.2rem;
+    background:none;
+    border:none;
+    border-bottom:3px solid transparent;
+    font-family:inherit;
+    font-size:.9rem;
+    font-weight:600;
+    color:var(--ink-muted);
+    cursor:pointer;
+    white-space:nowrap;
+    transition:color .25s ease, border-color .25s ease;
+    display:inline-flex;
+    align-items:center;
+    gap:.6rem;
+    position:relative;
+    letter-spacing:-.005em;
+  }
+  .tab:hover{color:var(--bok-red)}
+  .tab.active{
+    color:var(--bok-red);
+    border-bottom-color:var(--bok-red);
+    font-weight:700;
+  }
+  .tab.active::after{
+    content:"";
+    position:absolute;
+    left:50%;bottom:-3px;
+    transform:translateX(-50%);
+    width:60%;height:3px;
+    background:var(--grad-red-orange);
+    border-radius:2px 2px 0 0;
+  }
+  .tab-num{
+    display:inline-flex;
+    align-items:center;justify-content:center;
+    width:24px;height:24px;
+    border-radius:50%;
+    background:var(--line-soft);
+    color:var(--ink-muted);
+    font-size:.72rem;font-weight:800;
+    transition:all .2s ease;
+  }
+  .tab.active .tab-num{
+    background:var(--grad-red-orange);
+    color:#fff;
+    box-shadow:0 4px 10px rgba(200,16,46,.4);
+  }
+  .tab:hover .tab-num{background:var(--tint);color:var(--bok-red)}
+  .tab.active:hover .tab-num{background:var(--grad-red-orange);color:#fff}
+
+  /* Sections */
+  .panel{display:none;animation:fade .4s cubic-bezier(.4,0,.2,1)}
+  .panel.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .section-head{
+    padding:3rem 0 1.8rem;
+    margin-bottom:2.4rem;
+    position:relative;
+    border-bottom:1px solid var(--line);
+  }
+  .section-head::after{
+    content:"";
+    position:absolute;
+    left:0;bottom:-1px;
+    width:64px;height:2px;
+    background:var(--bok-red);
+    border-radius:2px;
+  }
+  .section-marker{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+    margin-bottom:1.2rem;
+    color:var(--ink-muted);
+  }
+  .section-marker .num{
+    font-size:.75rem;
+    font-weight:600;
+    color:var(--bok-red);
+    letter-spacing:.22em;
+    font-variant-numeric:tabular-nums;
+  }
+  .section-marker .rule{
+    flex:1;max-width:60px;
+    height:1px;
+    background:var(--line);
+  }
+  .section-marker .label{
+    font-size:.7rem;
+    font-weight:500;
+    color:var(--ink-muted);
+    text-transform:uppercase;
+    letter-spacing:.2em;
+  }
+  .section-head h2{
+    color:var(--ink);
+    font-weight:300;
+    letter-spacing:-.035em;
+    margin-bottom:.8rem;
+    font-size:2.4rem;
+    line-height:1.1;
+  }
+  .section-head h2 em{
+    font-style:normal;
+    font-weight:600;
+    color:var(--bok-red-deep);
+  }
+  .section-head > p{
+    font-size:1.05rem;
+    color:var(--ink-muted);
+    max-width:680px;
+    line-height:1.6;
+    font-weight:400;
+  }
+
+  /* Cards */
+  .grid{display:grid;gap:1.2rem}
+  .grid-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .grid-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:1.6rem;
+    transition:transform .3s cubic-bezier(.4,0,.2,1), box-shadow .3s ease, border-color .3s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .card::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;right:0;
+    height:3px;
+    background:var(--grad-red-orange);
+    opacity:0;
+    transition:opacity .3s ease;
+  }
+  .card:hover{
+    transform:translateY(-4px);
+    box-shadow:var(--shadow-lg);
+    border-color:rgba(200,16,46,.18);
+  }
+  .card:hover::before{opacity:1}
+  .card p{font-size:.95rem;line-height:1.6}
+  .card-accent{
+    border-left:0;
+    background:#fff;
+  }
+  .card-accent::before{
+    opacity:1;
+    background:var(--grad-red-orange);
+  }
+  .card-title{
+    display:flex;align-items:center;gap:.85rem;
+    margin-bottom:.85rem;
+  }
+  .card-title .icon{
+    flex:0 0 auto;
+    width:44px;height:44px;border-radius:12px;
+    background:var(--grad-red-orange);
+    color:#fff;
+    display:inline-flex;align-items:center;justify-content:center;
+    box-shadow:0 6px 16px rgba(200,16,46,.28), inset 0 1px 0 rgba(255,255,255,.2);
+    transition:transform .3s cubic-bezier(.4,0,.2,1);
+  }
+  .card:hover .card-title .icon{transform:scale(1.06) rotate(-2deg)}
+  .card-title h3{margin:0;font-size:1.1rem}
+  .card p:last-child{margin-bottom:0}
+
+  /* Vibrant card variants - alternating gradient icons */
+  .card:nth-child(3n+2) .card-title .icon{
+    background:linear-gradient(135deg,#F26722 0%,#FFB627 100%);
+    box-shadow:0 4px 12px rgba(242,103,34,.35);
+  }
+  .card:nth-child(3n+3) .card-title .icon{
+    background:linear-gradient(135deg,#E31837 0%,#FF4D6D 100%);
+    box-shadow:0 4px 12px rgba(227,24,55,.3);
+  }
+
+  /* Step list */
+  .steps{
+    counter-reset:step;
+    list-style:none;padding:0;margin:0;
+  }
+  .steps > li{
+    counter-increment:step;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:1.5rem 1.6rem 1.5rem 5.2rem;
+    margin-bottom:1rem;
+    position:relative;
+    box-shadow:var(--shadow);
+    transition:transform .3s cubic-bezier(.4,0,.2,1), box-shadow .3s ease, border-color .3s ease;
+  }
+  .steps > li:hover{
+    transform:translateX(6px);
+    box-shadow:var(--shadow-lg);
+    border-color:rgba(200,16,46,.15);
+  }
+  .steps > li::before{
+    content:counter(step);
+    position:absolute;
+    left:1.3rem; top:1.4rem;
+    width:44px;height:44px;
+    background:var(--grad-red-orange);
+    color:#fff;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:1.05rem;
+    box-shadow:0 8px 20px rgba(200,16,46,.32), inset 0 1px 0 rgba(255,255,255,.2);
+    letter-spacing:-.02em;
+    transition:transform .3s cubic-bezier(.4,0,.2,1);
+  }
+  .steps > li:hover::before{transform:scale(1.08)}
+  .steps > li:nth-child(2n)::before{
+    background:linear-gradient(135deg,#F26722 0%,#FFB627 100%);
+    box-shadow:0 6px 16px rgba(242,103,34,.35);
+  }
+  .steps > li:nth-child(3n)::before{
+    background:linear-gradient(135deg,#E31837 0%,#FF4D6D 100%);
+    box-shadow:0 6px 16px rgba(227,24,55,.35);
+  }
+  .steps > li h3{margin-bottom:.4rem;color:var(--bok-red-deep)}
+  .steps > li p:last-child{margin-bottom:0}
+  .steps > li ul{margin:.55rem 0 0;padding-left:1.2rem;color:var(--ink-soft)}
+  .steps > li ul li{margin-bottom:.35rem}
+
+  /* Callouts */
+  .callout{
+    background:var(--grad-warm);
+    border-left:4px solid var(--bok-red);
+    padding:1.35rem 1.5rem;
+    border-radius:0 var(--radius) var(--radius) 0;
+    margin:1.4rem 0;
+    box-shadow:0 4px 14px rgba(200,16,46,.05);
+    position:relative;
+  }
+  .callout p{font-size:.95rem;line-height:1.6}
+  .callout.warn{
+    background:linear-gradient(135deg,#FFF1E4 0%,#FFE4CC 100%);
+    border-left-color:var(--bok-orange);
+    box-shadow:0 4px 12px rgba(242,103,34,.08);
+  }
+  .callout.info{
+    background:linear-gradient(135deg,#FFF8F4 0%,#FFEEF0 100%);
+    border-left-color:var(--bok-red);
+  }
+  .callout h4{margin-bottom:.55rem;color:var(--bok-red-deep);font-size:.8rem;letter-spacing:.1em}
+  .callout.warn h4{color:#8B3A0F}
+  .callout.info h4{color:var(--bok-red-deep)}
+  .callout p:last-child{margin-bottom:0}
+
+  /* Tip list */
+  .tips{display:grid;gap:1rem}
+  .tip{
+    display:flex;gap:1.3rem;align-items:flex-start;
+    padding:1.4rem 1.5rem;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    transition:transform .3s cubic-bezier(.4,0,.2,1), box-shadow .3s ease, border-color .3s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .tip::after{
+    content:"";
+    position:absolute;
+    top:0;bottom:0;left:0;
+    width:5px;
+    background:var(--grad-red-orange);
+    transform:scaleY(0);
+    transform-origin:top;
+    transition:transform .3s ease;
+  }
+  .tip:hover{
+    transform:translateX(6px);
+    border-color:rgba(200,16,46,.22);
+    box-shadow:var(--shadow);
+  }
+  .tip:hover::after{transform:scaleY(1)}
+  .tip:nth-child(3n+2)::after{background:linear-gradient(180deg,#F26722,#FFB627)}
+  .tip:nth-child(3n+3)::after{background:linear-gradient(180deg,#E31837,#FF4D6D)}
+  .tip-num{
+    flex:0 0 auto;
+    background:var(--grad-red-orange);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    font-weight:800;font-size:2rem;
+    line-height:1;min-width:44px;
+    letter-spacing:-.04em;
+    font-variant-numeric:tabular-nums;
+  }
+  .tip:nth-child(3n+2) .tip-num{background:linear-gradient(135deg,#F26722,#FFB627);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .tip:nth-child(3n+3) .tip-num{background:linear-gradient(135deg,#E31837,#FF4D6D);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .tip-body h3{font-size:1.05rem;margin-bottom:.4rem;color:var(--ink);letter-spacing:-.01em}
+  .tip-body p{margin:0;color:var(--ink-soft);font-size:.95rem;line-height:1.6}
+
+  /* Contact strip */
+  .contact-strip{
+    background:var(--grad-hero);
+    color:#fff;
+    border-radius:var(--radius);
+    padding:2rem 2.2rem;
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:1.5rem;
+    align-items:center;
+    margin-bottom:2rem;
+    box-shadow:var(--shadow-lg);
+    position:relative;
+    overflow:hidden;
+  }
+  .contact-strip::before{
+    content:"";
+    position:absolute;
+    top:-50px;right:-50px;
+    width:240px;height:240px;
+    background:conic-gradient(from 225deg, var(--bok-gold) 0deg, var(--bok-orange-bright) 90deg, transparent 90deg);
+    border-radius:24px;
+    transform:rotate(45deg);
+    opacity:.35;
+    pointer-events:none;
+  }
+  .contact-strip > *{position:relative;z-index:1}
+  .contact-strip h2{color:#fff;margin-bottom:.35rem;font-weight:600;-webkit-text-fill-color:#fff;background:none;letter-spacing:-.025em}
+  .contact-strip p{color:rgba(255,255,255,.93);margin:0;font-size:1rem;line-height:1.55}
+  .contact-strip .phone{
+    font-size:1.85rem;font-weight:700;letter-spacing:-.01em;color:#fff;
+    display:block;margin-top:.85rem;
+    text-shadow:0 2px 12px rgba(0,0,0,.2);
+    font-variant-numeric:tabular-nums;
+  }
+  .contact-strip .phone small{display:block;font-size:.78rem;font-weight:500;opacity:.88;margin-top:.4rem;letter-spacing:.05em}
+  .contact-icon{
+    flex:0 0 auto;
+    width:72px;height:72px;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(0,0,0,.15);
+  }
+
+  /* Access list */
+  .access-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:.65rem;
+    list-style:none;padding:0;margin:1.1rem 0 0;
+  }
+  .access-list li{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius-sm);
+    padding:.8rem 1rem;
+    display:flex;align-items:center;gap:.7rem;
+    font-size:.92rem;font-weight:600;
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .access-list li:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .access-list .check{
+    width:22px;height:22px;flex:0 0 auto;
+    background:var(--grad-red-orange);
+    border-radius:50%;
+    display:inline-flex;align-items:center;justify-content:center;
+    box-shadow:0 3px 8px rgba(200,16,46,.3);
+  }
+  .access-list .check svg{width:13px;height:13px}
+  .access-list li:nth-child(3n+2) .check{background:linear-gradient(135deg,#F26722,#FFB627);box-shadow:0 3px 8px rgba(242,103,34,.3)}
+  .access-list li:nth-child(3n+3) .check{background:linear-gradient(135deg,#E31837,#FF4D6D);box-shadow:0 3px 8px rgba(227,24,55,.3)}
+
+  /* Restrictions */
+  .restrict-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+    gap:.6rem;
+    list-style:none;padding:0;margin:1.1rem 0 0;
+  }
+  .restrict-list li{
+    padding:.8rem 1rem .8rem 2.6rem;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius-sm);
+    font-size:.93rem;color:var(--ink-soft);
+    position:relative;
+    transition:transform .15s ease;
+  }
+  .restrict-list li:hover{transform:translateX(3px)}
+  .restrict-list li::before{
+    content:"";
+    position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+    width:22px;height:22px;
+    background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C8102E' stroke-width='2.5' stroke-linecap='round'><circle cx='12' cy='12' r='9'/><line x1='6' y1='6' x2='18' y2='18'/></svg>") center/contain no-repeat;
+  }
+
+  /* Nav buttons */
+  .panel-nav{
+    display:flex;justify-content:space-between;gap:1rem;
+    margin-top:3rem;padding-top:2rem;
+    border-top:1px solid var(--line);
+  }
+  .nav-btn{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius-sm);
+    padding:.9rem 1.5rem;
+    font-family:inherit;font-size:.92rem;font-weight:600;color:var(--ink-soft);
+    cursor:pointer;
+    transition:all .25s cubic-bezier(.4,0,.2,1);
+    display:flex;align-items:center;gap:.6rem;
+    letter-spacing:-.005em;
+  }
+  .nav-btn:hover{
+    border-color:var(--bok-red);
+    color:var(--bok-red);
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(200,16,46,.12);
+  }
+  .nav-btn.next{
+    background:var(--grad-red-orange);
+    color:#fff;
+    border-color:transparent;
+    box-shadow:0 8px 20px rgba(200,16,46,.28), inset 0 1px 0 rgba(255,255,255,.2);
+    font-weight:700;
+  }
+  .nav-btn.next:hover{
+    background:linear-gradient(135deg,#9A0C23 0%,#E31837 50%,#F26722 100%);
+    color:#fff;
+    transform:translateY(-2px);
+    box-shadow:0 12px 28px rgba(200,16,46,.36), inset 0 1px 0 rgba(255,255,255,.25);
+  }
+  .nav-btn[disabled]{opacity:.4;cursor:default}
+  .nav-btn[disabled]:hover{border-color:var(--line);color:var(--ink-soft);transform:none;box-shadow:none}
+
+  /* Footer */
+  footer{
+    margin-top:3rem;
+    padding:2.5rem 0 1.5rem;
+    border-top:1px solid var(--line);
+    color:var(--ink-muted);
+    font-size:.85rem;
+    text-align:center;
+  }
+  footer .footer-mark{
+    display:inline-block;
+    margin-bottom:.7rem;
+    width:44px;height:44px;
+    object-fit:contain;
+    background:#fff;
+    padding:5px;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(200,16,46,.18);
+  }
+
+  /* Kbd */
+  kbd{
+    background:var(--grad-red-orange);
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    padding:.2rem .55rem;
+    font-family:"SFMono-Regular",Menlo,Consolas,monospace;
+    font-size:.82em;
+    font-weight:600;
+    box-shadow:0 2px 6px rgba(200,16,46,.25);
+    display:inline-block;
+  }
+
+  /* Strong inline */
+  strong{color:var(--ink);font-weight:700}
+  .steps strong, .tip-body strong, .callout strong, .card strong{color:var(--bok-red-deep)}
+
+  /* Two-col */
+  .two-col{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:2rem;
+  }
+
+  /* Hint chip */
+  .chip{
+    display:inline-flex;align-items:center;gap:.4rem;
+    padding:.35rem .85rem;
+    background:linear-gradient(135deg,#FFEEF0 0%,#FFF1E4 100%);
+    color:var(--bok-red);
+    border:1px solid rgba(200,16,46,.15);
+    border-radius:100px;
+    font-size:.72rem;
+    font-weight:700;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    margin-bottom:.95rem;
+    box-shadow:0 2px 6px rgba(200,16,46,.06);
+  }
+  .chip::before{
+    content:"";
+    width:6px;height:6px;
+    border-radius:50%;
+    background:var(--grad-red-orange);
+    box-shadow:0 0 8px rgba(200,16,46,.4);
+  }
+
+  @media (max-width:720px){
+    .two-col{grid-template-columns:1fr}
+    .hero-title{font-size:2.4rem}
+    .contact-strip{grid-template-columns:1fr;text-align:left}
+    h2{font-size:1.65rem}
+    header.hero{padding:2rem 0 2.5rem}
+  }
+
+  /* Print */
+  @media print{
+    nav.tabs{display:none}
+    .panel{display:block !important;page-break-after:always}
+    .panel-nav{display:none}
+    body{background:#fff;background-image:none}
+    header.hero{background:#C8102E;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+
+  /* ===== CSS-ONLY TAB SWITCHING ===== */
+  .tab-radio { display: none; }
+
+  /* Hide all panels by default */
+  .panel { display: none; }
+
+  /* Show panel when its radio is checked */
+  #tab-welcome:checked ~ main #welcome,
+  #tab-day-one:checked ~ main #day-one,
+  #tab-bitlocker:checked ~ main #bitlocker,
+  #tab-systems:checked ~ main #systems,
+  #tab-remote:checked ~ main #remote,
+  #tab-laptop:checked ~ main #laptop,
+  #tab-security:checked ~ main #security,
+  #tab-help:checked ~ main #help { display: block; }
+
+  /* Active tab label styling */
+  #tab-welcome:checked ~ nav label[for="tab-welcome"],
+  #tab-day-one:checked ~ nav label[for="tab-day-one"],
+  #tab-bitlocker:checked ~ nav label[for="tab-bitlocker"],
+  #tab-systems:checked ~ nav label[for="tab-systems"],
+  #tab-remote:checked ~ nav label[for="tab-remote"],
+  #tab-laptop:checked ~ nav label[for="tab-laptop"],
+  #tab-security:checked ~ nav label[for="tab-security"],
+  #tab-help:checked ~ nav label[for="tab-help"] {
+    color: var(--bok-red);
+    border-bottom-color: var(--bok-red);
+    font-weight: 700;
+  }
+
+  /* Active tab num badge */
+  #tab-welcome:checked ~ nav label[for="tab-welcome"] .tab-num,
+  #tab-day-one:checked ~ nav label[for="tab-day-one"] .tab-num,
+  #tab-bitlocker:checked ~ nav label[for="tab-bitlocker"] .tab-num,
+  #tab-systems:checked ~ nav label[for="tab-systems"] .tab-num,
+  #tab-remote:checked ~ nav label[for="tab-remote"] .tab-num,
+  #tab-laptop:checked ~ nav label[for="tab-laptop"] .tab-num,
+  #tab-security:checked ~ nav label[for="tab-security"] .tab-num,
+  #tab-help:checked ~ nav label[for="tab-help"] .tab-num {
+    background: var(--grad-red-orange);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(200,16,46,.4);
+  }
+
+  /* Active tab underline indicator */
+  #tab-welcome:checked ~ nav label[for="tab-welcome"]::after,
+  #tab-day-one:checked ~ nav label[for="tab-day-one"]::after,
+  #tab-bitlocker:checked ~ nav label[for="tab-bitlocker"]::after,
+  #tab-systems:checked ~ nav label[for="tab-systems"]::after,
+  #tab-remote:checked ~ nav label[for="tab-remote"]::after,
+  #tab-laptop:checked ~ nav label[for="tab-laptop"]::after,
+  #tab-security:checked ~ nav label[for="tab-security"]::after,
+  #tab-help:checked ~ nav label[for="tab-help"]::after {
+    content: "";
+    position: absolute;
+    left: 50%; bottom: -3px;
+    transform: translateX(-50%);
+    width: 60%; height: 3px;
+    background: var(--grad-red-orange);
+    border-radius: 2px 2px 0 0;
+  }
+
+  /* label cursor */
+  label.tab, label.nav-btn { cursor: pointer; }
+</style>
+</head>
+<body>
+
+<!-- CSS-only tab state -->
+<input type="radio" name="bokf-tab" id="tab-welcome" class="tab-radio" checked>
+<input type="radio" name="bokf-tab" id="tab-day-one" class="tab-radio">
+<input type="radio" name="bokf-tab" id="tab-bitlocker" class="tab-radio">
+<input type="radio" name="bokf-tab" id="tab-systems" class="tab-radio">
+<input type="radio" name="bokf-tab" id="tab-remote" class="tab-radio">
+<input type="radio" name="bokf-tab" id="tab-laptop" class="tab-radio">
+<input type="radio" name="bokf-tab" id="tab-security" class="tab-radio">
+<input type="radio" name="bokf-tab" id="tab-help" class="tab-radio">
+
+
+<!-- Hero / Header -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand">
+      <img class="brand-mark" alt="BOK Financial" src="data:image/png;base64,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">
+      <div class="brand-text">
+        BOK Financial
+        <small>For internal use only</small>
+      </div>
+    </div>
+
+    <div class="eyebrow">New Hire Reference Guide</div>
+    <div class="hero-rule"></div>
+    <h1 class="hero-title">Welcome to <strong>BOK Financial.</strong></h1>
+    <p class="hero-sub">
+      A concise reference for your first days at the firm — secure access to your device, the systems you'll use daily,
+      remote connectivity, and the standards we operate by. Our IT Service Center is staffed around the clock.
+    </p>
+    <div class="hero-meta">
+      <span>Issued by IT Operations</span>
+      <span class="divider"></span>
+      <span>Confidential · Internal Use</span>
+    </div>
+
+    <div class="quick-row">
+      <div class="quick">
+        <div class="label">IT Service Center</div>
+        <div class="val">918.588.8600 <small>or 855.505.8600</small></div>
+      </div>
+      <div class="quick">
+        <div class="label">Also known as</div>
+        <div class="val">"8600"</div>
+      </div>
+      <div class="quick">
+        <div class="label">Availability</div>
+        <div class="val">24 / 7 / 365</div>
+      </div>
+      <div class="quick">
+        <div class="label">HR — ERC</div>
+        <div class="val">855.269.2653 <small>Mon–Fri, 8a–5p CT</small></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Tab nav -->
+<nav class="tabs" aria-label="Guide sections">
+  <div class="tabs-inner">
+    <label class="tab" for="tab-welcome"><span class="tab-num">1</span> Welcome</label>
+    <label class="tab" for="tab-day-one"><span class="tab-num">2</span> Day One Login</label>
+    <label class="tab" for="tab-bitlocker"><span class="tab-num">3</span> Set BitLocker PIN</label>
+    <label class="tab" for="tab-systems"><span class="tab-num">4</span> Core Systems</label>
+    <label class="tab" for="tab-remote"><span class="tab-num">5</span> Remote Access (ZPA)</label>
+    <label class="tab" for="tab-laptop"><span class="tab-num">6</span> Laptop Care</label>
+    <label class="tab" for="tab-security"><span class="tab-num">7</span> Security &amp; Restrictions</label>
+    <label class="tab" for="tab-help"><span class="tab-num">8</span> Get Help</label>
+  </div>
+</nav>
+
+<main class="app">
+
+  <!-- ============ 1. WELCOME ============ -->
+  <section id="welcome" class="panel" role="tabpanel">
+    <div class="section-head">
+      <div class="section-marker">
+        <span class="num">I</span>
+        <span class="rule"></span>
+        <span class="label">Orientation</span>
+      </div>
+      <h2>An <em>introduction</em> to your first days.</h2>
+      <p>A brief overview of what's ahead in this guide and the support that's available from day one.</p>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="card card-accent">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </span>
+          <h3>You're set up for success</h3>
+        </div>
+        <p>Your manager and IT have prepped your device. This guide walks you through the rest — at your own pace.</p>
+      </div>
+
+      <div class="card card-accent">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+          <h3>About 30 minutes</h3>
+        </div>
+        <p>That's roughly how long the initial login, BitLocker PIN setup, and Okta enrollment will take on your first day.</p>
+      </div>
+
+      <div class="card card-accent">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3>Help is always close</h3>
+        </div>
+        <p>If you get stuck — even at 2 a.m. — the IT Service Center is staffed 24/7. We're glad you're here.</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:2rem">
+      <h4>What you should already have access to</h4>
+      <p>Your manager will provide your initial credentials. From day one, you should be able to reach all of the following:</p>
+      <ul class="access-list">
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> BOKF network</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> PeopleNet (HR/payroll)</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> SuccessFactors</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> The Beacon (intranet)</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> Email (Outlook)</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> OneDrive</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> Microsoft Teams</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> Access@Work</li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span> Login@Work (Okta)</li>
+      </ul>
+      <p style="margin-top:1rem;font-size:.92rem">Third-party vendors may see less — if something's missing, your manager can help request it.</p>
+    </div>
+
+    <div class="panel-nav">
+      <button class="nav-btn prev" disabled>← Previous</button>
+      <label class="nav-btn next" for="tab-day-one">Day One Login →</label>
+    </div>
+  </section>
+
+  <!-- ============ 2. DAY ONE LOGIN ============ -->
+  <section id="day-one" class="panel" role="tabpanel">
+    <div class="section-head">
+      <div class="section-marker">
+        <span class="num">II</span>
+        <span class="rule"></span>
+        <span class="label">Day One Access</span>
+      </div>
+      <h2>Your <em>first sign-in.</em></h2>
+      <p>A desktop support technician may walk you through this — the full procedure is documented below for reference.</p>
+    </div>
+
+    <div class="callout info">
+      <h4>Before you start</h4>
+      <p>Have your <strong>initial login credentials</strong> ready — they come from your manager or the IT Service Center.
+      Keep them confidential. If you can't get your credentials, call <strong>918.588.8600</strong>.</p>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <h3>Power on your laptop</h3>
+        <p>When the <strong>BitLocker PIN screen</strong> appears, enter the temporary PIN: <kbd>0102345</kbd></p>
+      </li>
+      <li>
+        <h3>Enter your Network ID</h3>
+        <p>At the Windows login screen, type your <strong>Username / Network ID</strong> into the username box.</p>
+        <p>If a different username is shown, click <strong>"Switch User"</strong> first.</p>
+      </li>
+      <li>
+        <h3>Change your network password</h3>
+        <p>You'll be prompted to update your password. Enter the initial one your manager provided, then create a strong new password:</p>
+        <ul>
+          <li>At least <strong>12 characters</strong></li>
+          <li>Mix of <strong>uppercase, lowercase, numbers,</strong> and <strong>special characters</strong></li>
+          <li>Unique to BOK Financial — don't reuse passwords from other accounts</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Complete Okta / Zscaler registration</h3>
+        <p>Follow the on-screen setup prompts to register for <strong>Login@Work (Okta)</strong> and Zscaler. This sets you up for single sign-on and multi-factor authentication going forward.</p>
+      </li>
+      <li>
+        <h3>Verify your access</h3>
+        <p>Open <strong>Outlook</strong>, <strong>Teams</strong>, and <strong>The Beacon</strong> to make sure everything's reachable. If something doesn't load, the IT Service Center can help.</p>
+      </li>
+      <li>
+        <h3>Set your personal BitLocker PIN</h3>
+        <p>The next step is replacing the temporary BitLocker PIN with a 7-digit one only you know. Full walkthrough on the next page.</p>
+      </li>
+    </ol>
+
+    <div class="callout warn">
+      <h4>Strong identity verification</h4>
+      <p>If you call the IT Service Center for password or PIN help, you'll be asked for information unique to you.
+      If you can't answer the verification questions, your manager can call on your behalf.</p>
+    </div>
+
+    <div class="panel-nav">
+      <label class="nav-btn prev" for="tab-welcome">← Welcome</label>
+      <label class="nav-btn next" for="tab-bitlocker">Set BitLocker PIN →</label>
+    </div>
+  </section>
+
+  <!-- ============ 3. BITLOCKER PIN ============ -->
+  <section id="bitlocker" class="panel" role="tabpanel">
+    <div class="section-head">
+      <div class="section-marker">
+        <span class="num">III</span>
+        <span class="rule"></span>
+        <span class="label">Device Security</span>
+      </div>
+      <h2>Establish your <em>personal BitLocker PIN.</em></h2>
+      <p>BitLocker disk encryption protects company data on every BOK Financial laptop. Replacing the temporary PIN ensures only you can unlock the device.</p>
+    </div>
+
+    <div class="callout">
+      <h4>What is BitLocker?</h4>
+      <p>It's the encryption system that secures every BOK Financial laptop. The initial PIN was set by IT before your laptop shipped — you need to replace it with one only you know.</p>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <h3>Power on your laptop &amp; enter the initial PIN</h3>
+        <p>At the BitLocker prompt, enter the initial PIN. If you don't have it, call the IT Service Center at <strong>918.588.8600</strong>.</p>
+      </li>
+      <li>
+        <h3>Sign in to Windows</h3>
+        <p>Use the credentials from your manager. Once you're at the Windows desktop, you're ready for the next step.</p>
+      </li>
+      <li>
+        <h3>Open the Company Portal</h3>
+        <p>Click the <strong>Start menu</strong> and search for <strong>"Company Portal"</strong>. Open the app.</p>
+      </li>
+      <li>
+        <h3>Find the BitLocker app</h3>
+        <p>In the Company Portal search box (top-left), type <strong>BitLocker</strong>. Select the app called <strong>"Change or Set BitLocker Startup Pin"</strong>.</p>
+      </li>
+      <li>
+        <h3>Install &amp; launch</h3>
+        <p>Click <strong>Install</strong>. The app launches and prompts you to create a new PIN.</p>
+      </li>
+      <li>
+        <h3>Choose your PIN</h3>
+        <p>Pick a number between <strong>7 and 20 digits</strong> long. Type it in twice to confirm, then click <strong>Set Pin</strong>.</p>
+        <ul>
+          <li>Don't use obvious sequences (1234567, your birthday)</li>
+          <li>Don't write it down or share it</li>
+        </ul>
+      </li>
+      <li>
+        <h3>You're done</h3>
+        <p>Next time your laptop reboots or wakes, you'll use your new PIN. Issues? The Service Center is 24/7 at <strong>918.588.8600</strong>.</p>
+      </li>
+    </ol>
+
+    <div class="panel-nav">
+      <label class="nav-btn prev" for="tab-day-one">← Day One Login</label>
+      <label class="nav-btn next" for="tab-systems">Core Systems →</label>
+    </div>
+  </section>
+
+  <!-- ============ 4. CORE SYSTEMS ============ -->
+  <section id="systems" class="panel" role="tabpanel">
+    <div class="section-head">
+      <div class="section-marker">
+        <span class="num">IV</span>
+        <span class="rule"></span>
+        <span class="label">Core Platforms</span>
+      </div>
+      <h2>The systems you'll <em>use every day.</em></h2>
+      <p>A reference map of the platforms that power our day-to-day operations and where each one fits into your workflow.</p>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <h3>Login@Work (Okta)</h3>
+        </div>
+        <p>BOKF's name for the Okta platform. Single sign-on (SSO) means you log in once and reach most apps without re-entering credentials. Your <strong>My Apps Dashboard</strong> is the home base — every SSO app you have access to lives there.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+          </span>
+          <h3>The Beacon</h3>
+        </div>
+        <p>The BOK Financial intranet. Central hub for company news, corporate communications, line-of-business updates, events, employee discounts, training, and more.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <h3>PeopleNet (Ultipro)</h3>
+        </div>
+        <p>Our HR system for payroll, time, and attendance.</p>
+        <p><strong>First-time login:</strong> Your UserID is your <strong>employee ID</strong>. Initial password is your <strong>birthdate in MMDDYYYY format</strong>. After that, on the BOKF network you won't need credentials — open it from Login@Work or via The Beacon's Quick Links.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </span>
+          <h3>Access@Work</h3>
+        </div>
+        <p>Where you request access to additional applications and systems. Requires manager approval (and sometimes others). Some access is automatic; some takes a few days. Until you know the systems well, ask your manager or a colleague to file requests for you.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </span>
+          <h3>ServiceNow</h3>
+        </div>
+        <p>The service portal for incidents, service requests, and the knowledge base. The link is in the upper-right corner of your desktop — same place as the Service Center phone number.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <h3>Microsoft Teams</h3>
+        </div>
+        <p>Our collaboration and instant messaging platform. Already installed on your device. Your manager can add you to the right Teams. Search "MS Teams" on The Beacon for training.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </span>
+          <h3>SuccessFactors</h3>
+        </div>
+        <p>Our performance management system. Set goals, track development, and complete performance reviews.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          </span>
+          <h3>Printing</h3>
+        </div>
+        <p>BOKF printers live throughout our office buildings. You'll need your <strong>physical security badge</strong> to print. Non-BOKF printers aren't accessible by default.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </span>
+          <h3>Additional Software Installs</h3>
+        </div>
+        <p>Need an application that isn't already on your laptop? Open the <strong>Company Portal</strong> app from the Start menu — it's BOKF's self-service catalog of approved software.</p>
+        <p>Search for the app you need and click <strong>Install</strong>. Most titles install on demand without a ticket. If something you need isn't listed, request it through <strong>Access@Work</strong> or open a ServiceNow incident.</p>
+      </div>
+    </div>
+
+    <div class="panel-nav">
+      <label class="nav-btn prev" for="tab-bitlocker">← BitLocker PIN</label>
+      <label class="nav-btn next" for="tab-remote">Remote Access →</label>
+    </div>
+  </section>
+
+  <!-- ============ 5. REMOTE ACCESS / ZPA ============ -->
+  <section id="remote" class="panel" role="tabpanel">
+    <div class="section-head">
+      <div class="section-marker">
+        <span class="num">V</span>
+        <span class="rule"></span>
+        <span class="label">Remote Connectivity</span>
+      </div>
+      <h2>Connecting <em>securely from anywhere.</em></h2>
+      <p>BOK Financial uses <strong>Zscaler Private Access (ZPA)</strong> for general VPN connectivity. Softphone users on Five9 or Genesys use Cisco AnyConnect.</p>
+    </div>
+
+    <div class="callout warn">
+      <h4>Important — disconnect first</h4>
+      <p>If you're already connected via <strong>AnyConnect</strong> or BOKF VPN, <strong>disconnect that session</strong> before starting the ZPA process below.</p>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <h3>Launch the Zscaler ZPA agent</h3>
+        <p>Use Windows search to find and open <strong>Zscaler App</strong>.</p>
+        <ul>
+          <li><strong>Quick tip:</strong> Once it's open, right-click the icon and <strong>pin it to the taskbar</strong> for one-click access later.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Activate Private Access</h3>
+        <p>In the Zscaler window, click the <strong>"Turn on"</strong> link.</p>
+      </li>
+      <li>
+        <h3>Authenticate</h3>
+        <p>Click <strong>Authenticate</strong>. Enter your <strong>BOKF Network ID and password</strong>, then click <strong>Sign In</strong>.</p>
+      </li>
+      <li>
+        <h3>Complete Multi-Factor Authentication</h3>
+        <p>Use the drop-down to choose <strong>Okta Verify</strong> — this is the preferred method.</p>
+        <ul>
+          <li>If you haven't set up Okta Verify yet, use <strong>SMS Authentication</strong> for this one connection, then enroll in Okta Verify afterward.</li>
+        </ul>
+      </li>
+      <li>
+        <h3>You're authenticated</h3>
+        <p>Authentication Status will show a connected/checkmark indicator. Close the Zscaler window — you're good to go.</p>
+        <ul>
+          <li>You'll stay authenticated for <strong>14 days</strong> before ZPA requires you to sign in again.</li>
+          <li>That holds even if you power your laptop off and back on.</li>
+        </ul>
+      </li>
+    </ol>
+
+    <div class="callout info">
+      <h4>Don't have access yet?</h4>
+      <p>If ZPA isn't already provisioned for you, request it through <strong>Access@Work</strong>. Search "VPN" on The Beacon for the full reference. <strong>VPN isn't permitted on mobile devices</strong> — but many SSO apps don't need VPN at all.</p>
+    </div>
+
+    <div class="panel-nav">
+      <label class="nav-btn prev" for="tab-systems">← Core Systems</label>
+      <label class="nav-btn next" for="tab-laptop">Laptop Care →</label>
+    </div>
+  </section>
+
+  <!-- ============ 6. LAPTOP CARE ============ -->
+  <section id="laptop" class="panel" role="tabpanel">
+    <div class="section-head">
+      <div class="section-marker">
+        <span class="num">VI</span>
+        <span class="rule"></span>
+        <span class="label">Device Stewardship</span>
+      </div>
+      <h2>Caring for your <em>firm-issued laptop.</em></h2>
+      <p>Your computer is one of the most important tools you have. A few simple habits keep it — and the data on it — secure.</p>
+    </div>
+
+    <div class="tips">
+      <div class="tip">
+        <span class="tip-num">01</span>
+        <div class="tip-body">
+          <h3>Don't leave it in your car</h3>
+          <p>Or anywhere with extreme temperatures or direct sunlight. Big temperature swings damage hardware — and an unattended laptop is a magnet for theft. If it's ever lost or stolen, call the IT Service Center <strong>immediately</strong>.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">02</span>
+        <div class="tip-body">
+          <h3>Take it home at the end of the day</h3>
+          <p>Your laptop plays a key role in our disaster recovery plans — you might need to work from elsewhere. Before packing up: disconnect from the docking station, <strong>fully shut down</strong> (Start → Power → Shut down), and wait until it's off before closing the lid. This prevents dock and monitor reconnection issues the next morning.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">03</span>
+        <div class="tip-body">
+          <h3>Heading to a meeting in the same building?</h3>
+          <p>Leave the laptop <strong>powered on</strong> and carry it with the lid <strong>open</strong>. This helps monitors, keyboard, and mouse reconnect properly when you're back at your desk.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">04</span>
+        <div class="tip-body">
+          <h3>Leaving the building? Shut down fully.</h3>
+          <p>Then close the lid. The quick rule: <strong>Leaving the building</strong> → disconnect, then shut down. <strong>Staying in the building</strong> → leave on, lid open.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">05</span>
+        <div class="tip-body">
+          <h3>Don't leave it offline for too long</h3>
+          <p>Your laptop needs to connect to the BOK Financial network regularly to receive critical security updates.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">06</span>
+        <div class="tip-body">
+          <h3>Keep food, drinks, kids &amp; pets away</h3>
+          <p>One spill is all it takes. If you'll be around small children or pets, store the laptop out of reach.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">07</span>
+        <div class="tip-body">
+          <h3>Give it room to breathe</h3>
+          <p>Avoid soft surfaces (beds, couches) — they block vents and cause overheating. Keep it on flat, stable surfaces.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">08</span>
+        <div class="tip-body">
+          <h3>Heading out of the country?</h3>
+          <p>Don't assume your laptop can come along. Some countries are blocked for cybersecurity reasons. Submit an exception request in <strong>ServiceNow</strong> if you need to take it abroad.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">09</span>
+        <div class="tip-body">
+          <h3>Never check it as luggage</h3>
+          <p>Carry-on only. Applies to both domestic and international flights.</p>
+        </div>
+      </div>
+
+      <div class="tip">
+        <span class="tip-num">10</span>
+        <div class="tip-body">
+          <h3>Use the approved charger</h3>
+          <p>Only the charger provided with your laptop. Add a surge protector when possible.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel-nav">
+      <label class="nav-btn prev" for="tab-remote">← Remote Access</label>
+      <label class="nav-btn next" for="tab-security">Security →</label>
+    </div>
+  </section>
+
+  <!-- ============ 7. SECURITY ============ -->
+  <section id="security" class="panel" role="tabpanel">
+    <div class="section-head">
+      <div class="section-marker">
+        <span class="num">VII</span>
+        <span class="rule"></span>
+        <span class="label">Information Security</span>
+      </div>
+      <h2>Security <em>standards &amp; restrictions.</em></h2>
+      <p>BOK Financial takes cybersecurity seriously. Many access points are restricted by default and granted only by exception, generally through Access@Work.</p>
+    </div>
+
+    <h3 style="margin-bottom:.9rem">By default, these actions are <em>not</em> permitted:</h3>
+    <ul class="restrict-list">
+      <li>Using a USB storage device</li>
+      <li>Printing on a non-BOKF printer</li>
+      <li>Downloading or installing software from the internet</li>
+      <li>Accessing web-based email (Gmail, Hotmail, Yahoo, etc.)</li>
+      <li>Visiting websites flagged for inappropriate content</li>
+      <li>Streaming media on certain sites</li>
+      <li>Using personal cloud storage (Box, DropBox, etc.)</li>
+      <li>Accessing certain social media sites</li>
+    </ul>
+
+    <div class="callout" style="margin-top:1.8rem">
+      <h4>LinkedIn is the exception</h4>
+      <p>All employees should be able to access <strong>LinkedIn</strong> on the BOKF network.</p>
+    </div>
+
+    <div class="callout warn">
+      <h4>Need an exception?</h4>
+      <p>If your role requires something on the list above, work with your manager to request an exception through <strong>Access@Work</strong>. Manager approval is required (and sometimes additional approvers).</p>
+    </div>
+
+    <h3 style="margin-top:2.2rem;margin-bottom:.9rem">Good security habits</h3>
+    <div class="grid grid-2">
+      <div class="card card-accent">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <h3>Keep credentials confidential</h3>
+        </div>
+        <p>Never share your password or PIN. The Service Center will never ask you to share your password.</p>
+      </div>
+      <div class="card card-accent">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><circle cx="12" cy="16" r="1"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </span>
+          <h3>Lock when you step away</h3>
+        </div>
+        <p><kbd>Win</kbd> + <kbd>L</kbd> locks instantly. Make it a habit.</p>
+      </div>
+      <div class="card card-accent">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </span>
+          <h3>Report anything suspicious</h3>
+        </div>
+        <p>Phishing email, lost device, unusual behavior — call <strong>918.588.8600</strong> right away.</p>
+      </div>
+      <div class="card card-accent">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          </span>
+          <h3>Stay connected regularly</h3>
+        </div>
+        <p>Connecting to BOKF (or via ZPA) lets your laptop pick up critical security patches.</p>
+      </div>
+    </div>
+
+    <div class="panel-nav">
+      <label class="nav-btn prev" for="tab-laptop">← Laptop Care</label>
+      <label class="nav-btn next" for="tab-help">Get Help →</label>
+    </div>
+  </section>
+
+  <!-- ============ 8. HELP ============ -->
+  <section id="help" class="panel" role="tabpanel">
+    <div class="section-head">
+      <div class="section-marker">
+        <span class="num">VIII</span>
+        <span class="rule"></span>
+        <span class="label">Support</span>
+      </div>
+      <h2>Getting <em>the help you need.</em></h2>
+      <p>Whenever you're stuck — first day or fifth year — these are the people to call.</p>
+    </div>
+
+    <div class="contact-strip">
+      <div>
+        <div style="font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.9);margin-bottom:.3rem">For IT issues — 24/7/365</div>
+        <h2>IT Service Center</h2>
+        <p>Also known as "8600". Reach them anytime — password resets, PIN help, hardware issues, anything tech.</p>
+        <span class="phone">918.588.8600
+          <small>or 855.505.8600 — or open an incident in ServiceNow</small>
+        </span>
+      </div>
+      <div class="contact-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </span>
+          <h3>Employee Resource Center (ERC)</h3>
+        </div>
+        <p>For HR questions — benefits, payroll questions, leave, time off, anything people-related.</p>
+        <p><strong>855.269.2653</strong> (855.2MY.BOKF)<br>
+        <strong>EmployeeResourceCenter@bokf.com</strong><br>
+        Monday – Friday, 8 a.m. – 5 p.m. CT (excluding bank holidays)</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </span>
+          <h3>ServiceNow</h3>
+        </div>
+        <p>The self-service portal for incidents, service requests, and a knowledge base full of how-tos. Link is in the upper-right corner of your desktop.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </span>
+          <h3>The Beacon</h3>
+        </div>
+        <p>BOKF's intranet. Look here first for service request lists (Resources → Service requests), training, and how-tos. Search "VPN", "MS Teams", or "Login@Work" for those topics.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg>
+          </span>
+          <h3>Your manager</h3>
+        </div>
+        <p>For badge access issues, requests for additional system access, and anything you're not sure where to route — your manager is a great first stop.</p>
+      </div>
+    </div>
+
+    <div class="callout info" style="margin-top:2rem">
+      <h4>One more thing</h4>
+      <p>Welcome to BOK Financial. We're glad you're here — and the IT Service Center is happy to help anytime you need it.</p>
+    </div>
+
+    <div class="panel-nav">
+      <label class="nav-btn prev" for="tab-security">← Security</label>
+      <label class="nav-btn next" for="tab-welcome">Back to start ↑</label>
+    </div>
+  </section>
+
+  <footer>
+    <img class="footer-mark" alt="BOK Financial" src="data:image/png;base64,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" />
+    <div style="font-weight:600;color:var(--ink-soft)">BOK Financial — New Hire Welcome Guide</div>
+    <div style="font-size:.78rem;margin-top:.35rem">For internal use only · IT Service Center 918.588.8600 · 24/7/365</div>
+  </footer>
+</main>
+
+</body>
+</html>
